@@ -65,5 +65,8 @@ Este repositório adota controles automatizados de Governança 4.0 para assegura
 🪟 **MICROSOFT LEARN**
 * **Perfil:**<br>https://learn.microsoft.com/pt-br/users/rafaelornelastozato-2209
 
-💼 **LINKEDIN**
-* **Perfil Profissional:**<br>
+ 💼 **LINKEDIN**
+* **Perfil Profissional:**<br>https://www.linkedin.com/in/rafaeltozato81
+
+📬 **CONTACT**
+* **E-mail:**<br>ornelas.tozato@gmail.com
